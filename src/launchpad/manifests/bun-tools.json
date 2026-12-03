@@ -68,6 +68,13 @@
             "group": "fuel-javascript"
         },
         {
+            "package": "@alpinejs/csp",
+            "description": "Alpine's CSP build — stellar's tests run its own expression parser over every Alpine attribute, so the templates need no unsafe-eval. A library, not a CLI: it ships no command",
+            "url": "https://alpinejs.dev/advanced/csp",
+            "category": "development",
+            "group": "fuel-javascript"
+        },
+        {
             "package": "@mermaid-js/mermaid-cli",
             "description": "CLI for mermaid - render diagrams from .mmd files to SVG, PNG, or PDF",
             "url": "https://github.com/mermaid-js/mermaid-cli",
